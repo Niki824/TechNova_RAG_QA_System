@@ -1,0 +1,9 @@
+Artificial Intelligence is a field of computer science that focuses on creating systems capable of performing tasks that usually require human intelligence. These tasks include learning, reasoning, problem solving, understanding language, and recognizing images.
+
+Generative AI is a branch of artificial intelligence that creates new content such as text, images, music, code, and videos. Large language models are commonly used in generative AI applications to understand user prompts and produce meaningful responses.
+
+Retrieval-Augmented Generation, also known as RAG, is an AI technique that combines document retrieval with text generation. A RAG system first searches for relevant information from documents and then uses that retrieved context to generate an answer. This improves accuracy because the model answers based on provided documents instead of relying only on its training data.
+
+Vector embeddings are numerical representations of text. They help computers compare the meaning of sentences or documents. FAISS is a vector search library that allows fast similarity search between embeddings.
+
+RAG systems are useful in chatbots, document question answering, research assistants, company knowledge bases, and educational tools.
